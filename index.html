@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duquesa — Calendario de Adviento 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Ms+Madi&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="icon.png" type="image/png" />
+</head>
+<body>
+  <!-- Capa de nieve -->
+  <div class="snow-container" id="snowContainer" aria-hidden="true"></div>
+
+  <!-- Vista principal del calendario -->
+  <main class="calendar-wrapper" id="calendarWrapper">
+    <header class="header">
+      <img src="logo.png" alt="Duquesa" class="brand-logo" />
+      <h1 class="title-main">Calendario de adviento</h1>
+      <p class="title-year">2026</p>
+    </header>
+
+    <section class="building-stage" aria-label="Fachada del calendario de adviento">
+      <img src="calendario.png" alt="Edificio Calendario de Adviento Duquesa" class="building-img" />
+      <div class="doors-layer" id="doorsLayer"></div>
+    </section>
+    <footer class="credits">
+      HECHO POR @STUDIO222.OFICIAL
+    </footer>
+  </main>
+  
+  <!-- Vista en primer plano del sobre -->
+    <div class="envelope-overlay" id="envelopeOverlay" role="dialog" aria-modal="true" aria-labelledby="doorTitle">
+      <div class="gift-rain-container" id="giftRainContainer" aria-hidden="true"></div>
+      <div class="envelope-card" id="envelopeCard">
+        <span class="envelope-badge" id="doorTitle">Navidad Duquesa 2026</span>
+        
+        <div class="envelope-visual">
+          <img src="sobre.png" alt="Sobre sorpresa" class="envelope-img" />
+          <div class="gift-content">
+            <h2 class="gift-title" id="giftTitle"></h2>
+            <p class="gift-desc" id="giftDesc"></p>
+            <a
+              id="giftLink"
+              class="gift-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+            >
+              Ver regalo
+            </a>
+          </div>
+        </div>
+
+        <button type="button" class="close-hint" id="closeModalBtn">Volver al calendario</button>
+      </div>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
