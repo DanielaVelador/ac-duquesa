@@ -60,19 +60,19 @@ body.modal-open .calendar-wrapper {
 .title-main {
   font-family: 'Ms Madi', cursive;
   font-size: clamp(2rem, 8vw, 2.65rem);
-  font-weight: 400;
+  font-weight: 700;
   line-height: 0.9;
-  color: #c59b43; /* Dorado cálido */
-  text-shadow: none;
-  -webkit-text-stroke: 0;
+  color: #c59b43;
+  -webkit-text-stroke: 0.4px #c59b43;
   margin-bottom: 0;
 }
 
 .title-year {
   font-family: 'Ms Madi', cursive;
   font-size: clamp(1.75rem, 7vw, 2.25rem);
-  font-weight: 400;
-  color: #c59b43; /* Mismo tono dorado */
+  font-weight: 700;
+  color: #c59b43;
+  -webkit-text-stroke: 0.4px #c59b43;
   margin-top: -2px;
   letter-spacing: 0.02em;
 }
@@ -183,14 +183,15 @@ body.modal-open .calendar-wrapper {
 .envelope-badge {
   margin-bottom: 10px;
   background: transparent;
-  color: #c59b43; /* mismo dorado de "Calendario de adviento" */
+  color: #c59b43;
   border: none;
   padding: 0;
   border-radius: 0;
   box-shadow: none;
   font-family: 'Ms Madi', cursive;
   font-size: clamp(1.85rem, 6.5vw, 2.35rem);
-  font-weight: 400;
+  font-weight: 700;
+  -webkit-text-stroke: 0.5px #c59b43;
   line-height: 1.05;
 }
 
@@ -365,4 +366,39 @@ body.modal-open .calendar-wrapper {
 
 .gift-link[hidden] {
   display: none;
+}
+
+/* Barra de estado y cuenta regresiva */
+.status-bar {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+  width: 100%;
+}
+
+.status-counter {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+  color: #8a566b;
+  letter-spacing: 0.04em;
+}
+
+.status-pill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1.5px solid #e382a1;
+  background-color: rgba(255, 255, 255, 0.72);
+  color: #8a566b;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.status-pill.is-warning {
+  background-color: #c95f82;
+  border-color: #c95f82;
+  color: #ffffff;
 }
